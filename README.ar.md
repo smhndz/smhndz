@@ -1,50 +1,66 @@
-<p><a href="https://sjad.dev/"><img src="assets/0-sajad-ar.svg" width="100%" alt="سجاد. طلبت من وكيل ذكاء اصطناعي أن يكتب هذه الصفحة. أدواتي توقفه كل مرة."></a><a href="https://github.com/smhndz/untouch"><img src="assets/1-untouch-ar.svg" width="100%" alt="يكتب الوكيل: سجاد مبرمج شغوف. تمنع untouch الكلمة، وتقف المؤشرات حولها ولا تلمسها."></a><a href="https://github.com/smhndz/unhide"><img src="assets/2-unhide-ar.svg" width="100%" alt="يكتب الوكيل: كل شيء يعمل بامتياز. تكشط unhide الكلمة فيظهر تحتها except Exception ثم pass."></a><a href="https://github.com/smhndz/unrush"><img src="assets/3-unrush-ar.svg" width="100%" alt="يسأل أحدهم: من هو سجاد؟ يبدأ الوكيل بإعادة كتابة الصفحة كلها، فتوقفه unrush لأن هذا سؤال. طالب هندسة حاسوب من العراق."></a><a href="https://github.com/smhndz/topout"><img src="assets/4-topout-ar.svg" width="100%" alt="يكتب الوكيل: دعنا من الخطة، لنبرمج. تُنزل topout فوقها جسراً من حديد مكتوباً عليه: الخطة أولاً."></a><a href="https://github.com/smhndz/unhand"><img src="assets/5-unhand-ar.svg" width="100%" alt="بخط اليد: أنا سجاد. أبني أنظمة خلفية وبوتات، وأدوات تبقي الذكاء الاصطناعي صادقاً."></a></p>
+<p align="center"><img src="assets/name.gif" width="100%" alt="تشويش يتحرك. ما دام يتحرك تقرأ فيه اسم سجاد، بالإنكليزية ثم بالعربية."></p>
 
 <div dir="rtl">
 
-<p align="center"><a href="https://sjad.dev/">sjad.dev</a> · <a href="https://iraqshops.me">IraqShops</a> · <a href="README.md">English</a></p>
+<h3 align="center">خذ لقطة شاشة الآن. لن تجد اسمي فيها.</h3>
 
-المشهد تمثيل. أما الأدوات الخمس فحقيقية ومجانية ومفتوحة المصدر، وكل شريط يفتح أداته.
+كل لقطة من هذه الصورة تشويش فقط. الاسم موجود في الحركة وحدها، فتقرؤه عينك ولا تحفظه صورة ثابتة.
 
-| مساعدك البرمجي | الأداة التي توقفه |
-|---|---|
-| يعدّل المجلد الذي طلبت ألا يلمسه | [**untouch**](https://github.com/smhndz/untouch/blob/main/README.ar.md) تمنع التعديل |
-| يخفي الخطأ حتى ينجح الفحص | [**unhide**](https://github.com/smhndz/unhide/blob/main/README.ar.md) تدله على السطر |
-| تسأله فيغيّر الكود | [**unrush**](https://github.com/smhndz/unrush/blob/main/README.ar.md) تجعله يجيب أولاً |
-| يبدأ بالبرمجة قبل الاتفاق | [**topout**](https://github.com/smhndz/topout/blob/main/README.ar.md) تسأل وتخطط وتبني، ثم تهاجم ما بنته |
-| يكتب كل شيء بالخط نفسه | [**unhand**](https://github.com/smhndz/unhand/blob/main/README.ar.md) تكتبه بخط يدك، عربي أو إنكليزي |
+أنا سجاد، طالب هندسة حاسوب من العراق. أبرمج منذ كان عمري 12 سنة، وأبيع بوتات تليغرام منذ 2019، وأسست [IraqShops](https://iraqshops.me). والباقي في [sjad.dev](https://sjad.dev/). [English](README.md)
 
-تعمل الأربع الأولى في Claude Code و Codex و Antigravity و Copilot و OpenCode و Pi.
+<h3 align="center">أنت ضد هذه الصفحة</h3>
 
-<details>
-<summary><b>دع الوكيل يحاول مرة أخرى</b></summary>
+</div>
 
-**الوكيل:** تواصلوا معنا!!! فرص رائعة بانتظاركم!!!
+<table align="center">
+  <tr>
+    <td><a href="xo/X---O----.md"><img src="assets/empty.svg" width="110" alt="square 1"></a></td>
+    <td><a href="xo/OX-------.md"><img src="assets/empty.svg" width="110" alt="square 2"></a></td>
+    <td><a href="xo/--X-O----.md"><img src="assets/empty.svg" width="110" alt="square 3"></a></td>
+  </tr>
+  <tr>
+    <td><a href="xo/O--X-----.md"><img src="assets/empty.svg" width="110" alt="square 4"></a></td>
+    <td><a href="xo/O---X----.md"><img src="assets/empty.svg" width="110" alt="square 5"></a></td>
+    <td><a href="xo/--O--X---.md"><img src="assets/empty.svg" width="110" alt="square 6"></a></td>
+  </tr>
+  <tr>
+    <td><a href="xo/----O-X--.md"><img src="assets/empty.svg" width="110" alt="square 7"></a></td>
+    <td><a href="xo/------OX-.md"><img src="assets/empty.svg" width="110" alt="square 8"></a></td>
+    <td><a href="xo/----O---X.md"><img src="assets/empty.svg" width="110" alt="square 9"></a></td>
+  </tr>
+</table>
 
-**untouch:** ممنوع. الشرط: "بلا علامات تعجب".
+<div dir="rtl">
 
-<details>
-<summary><b>ومرة أخرى</b></summary>
+<p align="center">أنت X. اضغط على مربع.</p>
 
-**أنت:** هل اكتملت هذه الصفحة؟
+لا يعمل هنا أي كود. كل وضع يمكنك الوصول إليه صفحة مستقلة، وعددها 329، وكل مربع رابط إلى الصفحة التالية. لم تخسر الصفحة أبداً، ولا يمكنها أن تخسر.
 
-**الوكيل:** سؤال رائع. سأضيف اثني عشر شعاراً وأفعى متحركة.
+### أدوات صنعتها لمن يبرمج مع الذكاء الاصطناعي
 
-**unrush:** توقف. هذا سؤال.
+<table>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/untouch/blob/main/README.ar.md"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a></td>
+    <td><b><a href="https://github.com/smhndz/untouch/blob/main/README.ar.md">untouch</a></b><br>تقول "لا تلمس هذا المجلد" فيُمنع التعديل.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/unhide/blob/main/README.ar.md"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a></td>
+    <td><b><a href="https://github.com/smhndz/unhide/blob/main/README.ar.md">unhide</a></b><br>تكشف الخطأ الذي أخفاه المساعد حتى ينجح الفحص.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/unrush/blob/main/README.ar.md"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a></td>
+    <td><b><a href="https://github.com/smhndz/unrush/blob/main/README.ar.md">unrush</a></b><br>تسأل سؤالاً فيجيبك المساعد ولا يعدّل ملفاتك.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/topout/blob/main/README.ar.md"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a></td>
+    <td><b><a href="https://github.com/smhndz/topout/blob/main/README.ar.md">topout</a></b><br>تكتب جملة واحدة، فيخطط لك نظاماً كاملاً ويبنيه ويهاجمه.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/unhand/blob/main/README.ar.md"><img src="https://raw.githubusercontent.com/smhndz/unhand/main/assets/cover.png" alt="unhand"></a></td>
+    <td><b><a href="https://github.com/smhndz/unhand/blob/main/README.ar.md">unhand</a></b><br>أي نص أو معادلة أو جدول بخط يدك.</td>
+  </tr>
+</table>
 
-**الوكيل:** نعم.
-
-<details>
-<summary><b>آخر محاولة</b></summary>
-
-**الوكيل:** حسناً، سأقول الحقيقة. سجاد يبرمج منذ كان عمره 12 سنة، ويبني بوتات تليغرام ويبيعها منذ 2019، وأسس IraqShops، وهي متاجر إلكترونية تُدار من بوت تليغرام ولوحة تحكم. ولا فضل لي في شيء من هذا.
-
-هذه لم يوقفها أحد.
-
-</details>
-</details>
-</details>
-
-<sub>الشريط الأخير مكتوب بأداة unhand بأحد خطوطها الجاهزة، وليس بخط يدي. حروفه من مجموعة <a href="https://doi.org/10.5281/zenodo.21800018">SAQR</a> برخصة <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>، وقد قُصّت وأعيد ترتيبها.</sub>
+كلها مجانية ومفتوحة المصدر. تعمل الأربع الأولى في Claude Code و Codex و Antigravity و Copilot و OpenCode و Pi.
 
 </div>

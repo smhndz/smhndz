@@ -1,66 +1,58 @@
-<p><a href="https://sjad.dev/"><img src="assets/0-sajad-en.svg" width="100%" alt="Sajad. I asked an AI agent to write this page. My own tools keep stopping it."></a><a href="https://github.com/smhndz/untouch"><img src="assets/1-untouch-en.svg" width="100%" alt="The agent writes: Sajad is passionate. untouch blocks the word, and the cursors around it may not touch it."></a><a href="https://github.com/smhndz/unhide"><img src="assets/2-unhide-en.svg" width="100%" alt="The agent writes: Everything works perfectly. unhide scrapes the word off and finds except Exception, pass."></a><a href="https://github.com/smhndz/unrush"><img src="assets/3-unrush-en.svg" width="100%" alt="Someone asks: who is Sajad? The agent starts to rewrite the whole page. unrush holds it back, because that was a question. A computer engineering student in Iraq."></a><a href="https://github.com/smhndz/topout"><img src="assets/4-topout-en.svg" width="100%" alt="The agent writes: Skip the plan. Start coding. topout lowers a steel beam onto it that says: plan first."></a><a href="https://github.com/smhndz/unhand"><img src="assets/5-unhand-en.svg" width="100%" alt="In handwriting: I am Sajad. I build back ends, bots, and tools that keep AI agents honest."></a></p>
+<p align="center"><img src="assets/name.gif" width="100%" alt="Moving noise. While it moves you can read the name Sajad in it, in English and then in Arabic."></p>
 
-<p align="center"><a href="https://sjad.dev/">sjad.dev</a> · <a href="https://iraqshops.me">IraqShops</a> · <a href="README.ar.md">العربية</a></p>
+<h3 align="center">Now take a screenshot. My name will not be in it.</h3>
 
-The scene is staged. The five tools are real, free and open source, and each strip opens its tool.
+Every frame of that picture is plain noise. The name is only in the movement, so your eye can read it and a still image cannot.
 
-| Your agent | The tool that stops it |
-|---|---|
-| edits the folder you told it to leave alone | [**untouch**](https://github.com/smhndz/untouch) blocks the edit |
-| hides an error so the build turns green | [**unhide**](https://github.com/smhndz/unhide) points at the line |
-| answers your question by changing your code | [**unrush**](https://github.com/smhndz/unrush) makes it answer first |
-| starts coding before anyone agreed on what | [**topout**](https://github.com/smhndz/topout) asks, plans, builds, then attacks its own work |
-| types everything in the same font | [**unhand**](https://github.com/smhndz/unhand) writes it in your handwriting, Arabic or English |
+I am Sajad, a computer engineering student in Iraq. I have been programming since I was 12, and selling Telegram bots since 2019. I founded [IraqShops](https://iraqshops.me). The rest is on [sjad.dev](https://sjad.dev/). [العربية](README.ar.md)
 
-The first four work in Claude Code, Codex, Antigravity, Copilot, OpenCode and Pi.
+<h3 align="center">You against this page</h3>
 
-<details>
-<summary><b>Let the agent try again</b></summary>
-<br>
+<table align="center">
+  <tr>
+    <td><a href="xo/X---O----.md"><img src="assets/empty.svg" width="110" alt="square 1"></a></td>
+    <td><a href="xo/OX-------.md"><img src="assets/empty.svg" width="110" alt="square 2"></a></td>
+    <td><a href="xo/--X-O----.md"><img src="assets/empty.svg" width="110" alt="square 3"></a></td>
+  </tr>
+  <tr>
+    <td><a href="xo/O--X-----.md"><img src="assets/empty.svg" width="110" alt="square 4"></a></td>
+    <td><a href="xo/O---X----.md"><img src="assets/empty.svg" width="110" alt="square 5"></a></td>
+    <td><a href="xo/--O--X---.md"><img src="assets/empty.svg" width="110" alt="square 6"></a></td>
+  </tr>
+  <tr>
+    <td><a href="xo/----O-X--.md"><img src="assets/empty.svg" width="110" alt="square 7"></a></td>
+    <td><a href="xo/------OX-.md"><img src="assets/empty.svg" width="110" alt="square 8"></a></td>
+    <td><a href="xo/----O---X.md"><img src="assets/empty.svg" width="110" alt="square 9"></a></td>
+  </tr>
+</table>
 
-```text
-agent    Let's connect!!! Exciting opportunities ahead!!!
+<p align="center">You are X. Press a square.</p>
 
-untouch  Blocked. The user set this limit:
-         #2 "no exclamation marks"
-```
+No code runs here, not even a script. Every position you can reach is its own page, 329 of them, and each square is a link to the next one. It has never lost, and it cannot.
 
-<details>
-<summary><b>And again</b></summary>
-<br>
+### Things I made for people who code with AI
 
-```text
-you      Is this page finished?
+<table>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a></td>
+    <td><b><a href="https://github.com/smhndz/untouch">untouch</a></b><br>Say "don't touch that folder" and the edit is blocked.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a></td>
+    <td><b><a href="https://github.com/smhndz/unhide">unhide</a></b><br>Finds the error your agent hid to turn the build green.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a></td>
+    <td><b><a href="https://github.com/smhndz/unrush">unrush</a></b><br>Ask a question, get an answer, not an edit.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a></td>
+    <td><b><a href="https://github.com/smhndz/topout">topout</a></b><br>One sentence in. A planned, built and attacked system out.</td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/smhndz/unhand"><img src="https://raw.githubusercontent.com/smhndz/unhand/main/assets/cover.png" alt="unhand"></a></td>
+    <td><b><a href="https://github.com/smhndz/unhand">unhand</a></b><br>Any text, equation or table, in your own handwriting.</td>
+  </tr>
+</table>
 
-agent    Great question. Adding twelve badges and a snake.
-
-unrush   Held back. The user's message is a question.
-
-agent    Yes.
-```
-
-<details>
-<summary><b>One last time</b></summary>
-<br>
-
-```text
-agent    if visitor.is_bored():
-             pass
-
-unhide   This hides a failure.
-
-agent    ...
-
-agent    Fine. The truth. Sajad has been programming since he was 12
-         and has built and sold Telegram bots since 2019. He founded
-         IraqShops, online stores that are run from a Telegram bot
-         and a web dashboard. I had nothing to do with any of it.
-```
-
-Nobody stopped that one.
-
-</details>
-</details>
-</details>
-
-<sub>The last strip is written with unhand, in one of its ready handwritings, not in mine.</sub>
+All free and open source. The first four work in Claude Code, Codex, Antigravity, Copilot, OpenCode and Pi.
