@@ -8,9 +8,10 @@ I am Sajad, a computer engineering student and full-stack developer in Iraq, and
 
 I make free tools for people who code with AI. The first four work in Claude Code, Codex, Antigravity, Copilot, OpenCode and Pi.
 
-### The object is real. Turn it.
+<details>
+<summary><b>The object is real. Open it and turn it with the mouse.</b></summary>
 
-Drag it with the mouse. From the front it is SAJAD, from the side it is سجاد.
+From the front it is SAJAD, from the side it is سجاد.
 
 ```stl
 solid sajad
@@ -13414,3 +13415,5 @@ endloop
 endfacet
 endsolid
 ```
+
+</details>

@@ -14,11 +14,10 @@
 
 أصنع أدوات مجانية لمن يبرمج مع الذكاء الاصطناعي. تعمل الأربع الأولى في Claude Code و Codex و Antigravity و Copilot و OpenCode و Pi.
 
-### المجسم حقيقي، دوّره بنفسك
+<details>
+<summary><b>المجسم حقيقي. افتحه ودوّره بالماوس.</b></summary>
 
-اسحبه بالماوس. من الأمام تقرأ SAJAD، ومن الجنب تقرأ سجاد.
-
-</div>
+من الأمام تقرأ SAJAD، ومن الجنب تقرأ سجاد.
 
 ```stl
 solid sajad
@@ -13422,3 +13421,7 @@ endloop
 endfacet
 endsolid
 ```
+
+</details>
+
+</div>
